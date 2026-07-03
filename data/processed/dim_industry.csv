@@ -1,0 +1,90 @@
+Industry,Sector,industry_id
+Social Assistance,Non-Profit,1
+Health Care Services & Hospitals,Health Care,2
+Internet,Information Technology,3
+IT Services,Information Technology,4
+Sports & Recreation,"Arts, Entertainment & Recreation",5
+Investment Banking & Asset Management,Finance,6
+Insurance Carriers,Insurance,7
+Venture Capital & Private Equity,Finance,8
+Research & Development,Business Services,9
+-1,-1,10
+Advertising & Marketing,Business Services,11
+Brokerage Services,Finance,12
+Building & Personnel Services,Business Services,13
+Consulting,Business Services,14
+Casual Restaurants,"Restaurants, Bars & Food Services",15
+Enterprise Software & Network Solutions,Information Technology,16
+Lending,Finance,17
+Banks & Credit Unions,Finance,18
+Computer Hardware & Software,Information Technology,19
+Staffing & Outsourcing,Business Services,20
+Motion Picture Production & Distribution,Media,21
+Legal,Accounting & Legal,22
+Real Estate,Real Estate,23
+Federal Agencies,Government,24
+TV Broadcast & Cable Networks,Media,25
+Accounting,Accounting & Legal,26
+Food & Beverage Stores,Retail,27
+"Health, Beauty, & Fitness",Consumer Services,28
+Biotech & Pharmaceuticals,Biotech & Pharmaceuticals,29
+Insurance Agencies & Brokerages,Insurance,30
+Gambling,"Arts, Entertainment & Recreation",31
+Video Games,Media,32
+Colleges & Universities,Education,33
+Architectural & Engineering Services,Business Services,34
+General Repair & Maintenance,"Construction, Repair & Maintenance",35
+Security Services,Business Services,36
+News Outlet,Media,37
+Commercial Equipment Repair & Maintenance,"Construction, Repair & Maintenance",38
+Publishing,Media,39
+Energy,"Oil, Gas, Energy & Utilities",40
+Other Retail Stores,Retail,41
+Health Fundraising Organizations,Non-Profit,42
+Utilities,"Oil, Gas, Energy & Utilities",43
+Consumer Products Manufacturing,Manufacturing,44
+Municipal Governments,Government,45
+Electrical & Electronic Manufacturing,Manufacturing,46
+Industrial Manufacturing,Manufacturing,47
+Preschool & Child Care,Education,48
+Aerospace & Defense,Aerospace & Defense,49
+Food & Beverage Manufacturing,Manufacturing,50
+Vehicle Dealers,Retail,51
+Telecommunications Services,Telecommunications,52
+Construction,"Construction, Repair & Maintenance",53
+Financial Transaction Processing,Finance,54
+Beauty & Personal Accessories Stores,Retail,55
+Automotive Parts & Accessories Stores,Retail,56
+Chemical Manufacturing,Manufacturing,57
+"Department, Clothing, & Shoe Stores",Retail,58
+K-12 Education,Education,59
+Transportation Management,Transportation & Logistics,60
+Miscellaneous Manufacturing,Manufacturing,61
+Logistics & Supply Chain,Transportation & Logistics,62
+Catering & Food Service Contractors,"Restaurants, Bars & Food Services",63
+Health Care Products Manufacturing,Manufacturing,64
+Drug & Health Stores,Retail,65
+Wholesale,Business Services,66
+Membership Organizations,Business Services,67
+Oil & Gas Services,"Oil, Gas, Energy & Utilities",68
+Sporting Goods Stores,Retail,69
+Gas Stations,Retail,70
+Truck Rental & Leasing,Transportation & Logistics,71
+Express Delivery Services,Transportation & Logistics,72
+"Cable, Internet & Telephone Providers",Telecommunications,73
+Metals Brokers,Mining & Metals,74
+Grocery Stores & Supermarkets,Retail,75
+Pet & Pet Supplies Stores,Retail,76
+Education Training Services,Education,77
+Financial Analytics & Research,Finance,78
+Audiovisual,"Arts, Entertainment & Recreation",79
+Transportation Equipment Manufacturing,Manufacturing,80
+Convenience Stores & Truck Stops,"Restaurants, Bars & Food Services",81
+Consumer Product Rental,Consumer Services,82
+Consumer Electronics & Appliances Stores,Retail,83
+State & Regional Agencies,Government,84
+Trucking,Transportation & Logistics,85
+Stock Exchanges,Finance,86
+Home Centers & Hardware Stores,Retail,87
+General Merchandise & Superstores,Retail,88
+"Hotels, Motels, & Resorts",Travel & Tourism,89

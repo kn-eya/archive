@@ -1,0 +1,254 @@
+Location,location_id
+"New York, NY",1
+"Fairfield, NJ",2
+"Jersey City, NJ",3
+"Brooklyn, NY",4
+"Weehawken, NJ",5
+"Long Island City, NY",6
+"Florham Park, NJ",7
+"Manhasset, NY",8
+"Newark, NJ",9
+"Queens Village, NY",10
+"Haworth, NJ",11
+"Fort Lee, NJ",12
+"South Plainfield, NJ",13
+"Bronx, NY",14
+"Little Ferry, NJ",15
+"Lake Success, NY",16
+"Summit, NJ",17
+"Valley Stream, NY",18
+"Berkeley Heights, NJ",19
+"Essex Fells, NJ",20
+"Franklin Lakes, NJ",21
+"Mount Vernon, NY",22
+"Secaucus, NJ",23
+"West Orange, NJ",24
+"Far Rockaway, NY",25
+"Woodbridge, NJ",26
+"Parsippany, NJ",27
+"Whippany, NJ",28
+"Great Neck, NY",29
+"Hoboken, NJ",30
+"Staten Island, NY",31
+"Harrison, NY",32
+"Iselin, NJ",33
+"Montvale, NJ",34
+"Woodcliff Lake, NJ",35
+"Salt Lake City, UT",36
+"West Jordan, UT",37
+"Lehi, UT",38
+"Draper, UT",39
+"American Fork, UT",40
+"Sandy, UT",41
+"Riverton, UT",42
+"Reedley, CA",43
+"Visalia, CA",44
+"Hanford, CA",45
+"Hampton, VA",46
+"Norfolk, VA",47
+"Portsmouth, VA",48
+"Chesapeake, VA",49
+"Smithfield, VA",50
+"Suffolk, VA",51
+"Newport News, VA",52
+"Virginia Beach, VA",53
+"Yorktown, VA",54
+"Fort Eustis, VA",55
+"Gainesville, FL",56
+"Alachua, FL",57
+"El Segundo, CA",58
+"Santa Monica, CA",59
+"Los Angeles, CA",60
+"Hermosa Beach, CA",61
+"Gardena, CA",62
+"Burbank, CA",63
+"Culver City, CA",64
+"Glendale, CA",65
+"Inglewood, CA",66
+"Venice, CA",67
+"Pasadena, CA",68
+"Cerritos, CA",69
+"Carson, CA",70
+"Irwindale, CA",71
+"Anaheim, CA",72
+"Beverly Hills, CA",73
+"Long Beach, CA",74
+"Northridge, CA",75
+"Alhambra, CA",76
+"Brea, CA",77
+"Duarte, CA",78
+"Woodland Hills, CA",79
+"Monterey Park, CA",80
+"Marina del Rey, CA",81
+"Arcadia, CA",82
+"Torrance, CA",83
+"Panorama City, CA",84
+"Signal Hill, CA",85
+"Azusa, CA",86
+"City of Industry, CA",87
+"Pico Rivera, CA",88
+"Whittier, CA",89
+"San Fernando, CA",90
+"Chicago, IL",91
+"Downers Grove, IL",92
+"Broadview, IL",93
+"Woodridge, IL",94
+"Burr Ridge, IL",95
+"Rolling Meadows, IL",96
+"Deerfield, IL",97
+"Northlake, IL",98
+"Northbrook, IL",99
+"Des Plaines, IL",100
+"Itasca, IL",101
+"Evanston, IL",102
+"Bridgeview, IL",103
+"Oak Brook, IL",104
+"Maywood, IL",105
+"Northfield, IL",106
+"Glenview, IL",107
+"Elk Grove Village, IL",108
+"Arlington Heights, IL",109
+"Houston, TX",110
+"Stafford, TX",111
+"Pearland, TX",112
+"Sugar Land, TX",113
+"Pasadena, TX",114
+"Spring, TX",115
+"Tempe, AZ",116
+"Phoenix, AZ",117
+"Scottsdale, AZ",118
+"Glendale, AZ",119
+"Chandler, AZ",120
+"Mesa, AZ",121
+"DC Ranch, AZ",122
+"King of Prussia, PA",123
+"Plymouth Meeting, PA",124
+"Blue Bell, PA",125
+"Fort Washington, PA",126
+"Philadelphia, PA",127
+"Wilmington, DE",128
+"Malvern, PA",129
+"Horsham, PA",130
+"Camden, NJ",131
+"Feasterville Trevose, PA",132
+"Radnor, PA",133
+"West Conshohocken, PA",134
+"Wayne, PA",135
+"Bensalem, PA",136
+"Exton, PA",137
+"Doylestown, PA",138
+"Allegheny West, PA",139
+"Paoli, PA",140
+"Chester Township, PA",141
+"Conshohocken, PA",142
+"West Chester, PA",143
+"Mount Laurel, NJ",144
+"Ridley Park, PA",145
+"Berwyn, PA",146
+"Newtown, PA",147
+"Newtown Square, PA",148
+"Boothwyn, PA",149
+"Norristown, PA",150
+"West Point, PA",151
+"Marlton, NJ",152
+"Moorestown, NJ",153
+"San Antonio, TX",154
+"Lackland AFB, TX",155
+"Fort Sam Houston, TX",156
+"San Diego, CA",157
+"National City, CA",158
+"El Cajon, CA",159
+"Plano, TX",160
+"Allen, TX",161
+"Arlington, TX",162
+"Dallas, TX",163
+"Richardson, TX",164
+"Irving, TX",165
+"Grapevine, TX",166
+"Lewisville, TX",167
+"Addison, TX",168
+"Tarrant, TX",169
+"Carrollton, TX",170
+"Southlake, TX",171
+"Coppell, TX",172
+"Farmers Branch, TX",173
+"Newark, CA",174
+"Santa Clara, CA",175
+"Redwood City, CA",176
+"Cupertino, CA",177
+"Fremont, CA",178
+"San Jose, CA",179
+"Menlo Park, CA",180
+"Palo Alto, CA",181
+"Mountain View, CA",182
+"Sunnyvale, CA",183
+"Los Gatos, CA",184
+"Stanford, CA",185
+"East Palo Alto, CA",186
+"Pleasanton, CA",187
+"Union City, CA",188
+"Milpitas, CA",189
+"Campbell, CA",190
+"Austin, TX",191
+"West Lake Hills, TX",192
+"Round Rock, TX",193
+"Cedar Park, TX",194
+"Jacksonville, FL",195
+"Fort Worth, TX",196
+"Roanoke, TX",197
+"Westlake, TX",198
+"Columbus, OH",199
+"Westerville, OH",200
+"Hilliard, OH",201
+"Dublin, OH",202
+"Charlotte, NC",203
+"Mooresville, NC",204
+"Huntersville, NC",205
+"Fort Mill, SC",206
+"Indian Trail, NC",207
+"San Francisco, CA",208
+"San Rafael, CA",209
+"San Mateo, CA",210
+"Oakland, CA",211
+"Berkeley, CA",212
+"Burlingame, CA",213
+"Foster City, CA",214
+"Marin City, CA",215
+"Daly City, CA",216
+"South San Francisco, CA",217
+"San Bruno, CA",218
+"Emeryville, CA",219
+"Novato, CA",220
+"Millbrae, CA",221
+"San Ramon, CA",222
+"Hercules, CA",223
+"Alameda, CA",224
+"Walnut Creek, CA",225
+"Carmel, IN",226
+"Indianapolis, IN",227
+"Whitestown, IN",228
+"Jeffersonville, IN",229
+"Beech Grove, IN",230
+"Lawrence, IN",231
+"Redmond, WA",232
+"Seattle, WA",233
+"Issaquah, WA",234
+"Kent, WA",235
+"Bellevue, WA",236
+"Renton, WA",237
+"Kirkland, WA",238
+"Athens, GA",239
+"Burlingame, KS",240
+"Topeka, KS",241
+"Denver, CO",242
+"Centennial, CO",243
+"Boulder, CO",244
+"Greenwood Village, Arapahoe, CO",245
+"Henderson, CO",246
+"Englewood, CO",247
+"Lakewood, CO",248
+"Lone Tree, CO",249
+"Louisville, CO",250
+"Aurora, CO",251
+"Broomfield, CO",252
+"Littleton, CO",253
